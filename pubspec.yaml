@@ -1,0 +1,39 @@
+name: billmaster
+description: BillMaster - rebuilt UI
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Default icons
+  cupertino_icons: ^1.0.5
+
+  # Signup screen
+  country_picker: ^2.0.17
+
+  # Fonts
+  google_fonts: ^6.2.1
+
+  # Splash + Onboarding packages
+  animated_text_kit: ^4.2.2
+  iconsax: ^0.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/back_3.jpg
+    - assets/images/onboarding1.png
+    - assets/images/onboarding2.png
+    - assets/images/onboarding3.png
+    - assets/images/dummy-profile-pic-300x300.jpg
